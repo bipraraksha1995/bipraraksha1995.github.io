@@ -21,3 +21,6 @@ Technology explorer and local keyword-based assistant. All labs are simulations;
 
 ## V4 additions
 Cloud globe (schematic latitude/longitude grid), request topology, incident quizzes, on-demand public GitHub repositories, recruiter snapshot and browser speech controls. No live cloud operations. Voice recognition depends on browser support and permission; it may use an online browser service. Print profile is not a verified resume. GitHub API is unauthenticated and rate limited. Existing Pages workflow remains compatible. For Docker, rebuild with the updated nginx.conf. 
+
+## V5
+Sticky navigation, bento project cards, hash-based project detail views, About section and Space Grotesk headings (Google Fonts, with local fallback). Upload index.html, style.css and app.js to the existing V4 repository. For Docker also update nginx.conf. Browser testing pending.
