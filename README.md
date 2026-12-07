@@ -12,3 +12,6 @@ Alternatively run `python3 -m http.server 8080` in this directory.
 Edit `profile` in app.js to add verified email, GitHub, LinkedIn and resume URL. Empty links are hidden. If hosting a local resume, add the PDF and a corresponding COPY instruction in Dockerfile. Edit projects and skills in app.js and career history in index.html. Review all case studies and employer names before publishing. Titles describe functional work rather than verified HR designations. No confidential IPs, credentials, customer names or invented impact metrics are included.
 
 For public deployment, configure HTTPS at your reverse proxy. The Docker setup has not been runtime-tested in this environment.
+
+## V2
+Upload all root files and assets directory to your existing GitHub repository. Replace .github/workflows/static.yml with the included version. The portraits are original photos animated using CSS, not a rigged 3D avatar. The lab is simulated and the Q&A is predefined. No backend or build dependencies. Browser and Docker runtime not verified here.
