@@ -33,7 +33,8 @@ jobs:
       - name: Prepare Portfolio
         run: |
           mkdir -p public
-          cp index.html style.css app.js public/
+          cp index.html style.css app.js lab.js public/
+          cp -r assets public/
 
       - name: Upload Portfolio
         uses: actions/upload-pages-artifact@v3
