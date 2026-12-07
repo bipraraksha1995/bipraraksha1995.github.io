@@ -15,3 +15,9 @@ For public deployment, configure HTTPS at your reverse proxy. The Docker setup h
 
 ## V2
 Upload all root files and assets directory to your existing GitHub repository. Replace .github/workflows/static.yml with the included version. The portraits are original photos animated using CSS, not a rigged 3D avatar. The lab is simulated and the Q&A is predefined. No backend or build dependencies. Browser and Docker runtime not verified here.
+
+## V3
+Technology explorer and local keyword-based assistant. All labs are simulations; Ansible is a demonstration, Kubernetes is lab experience. Existing GitHub Pages workflow is unchanged.
+
+## V4 additions
+Cloud globe (schematic latitude/longitude grid), request topology, incident quizzes, on-demand public GitHub repositories, recruiter snapshot and browser speech controls. No live cloud operations. Voice recognition depends on browser support and permission; it may use an online browser service. Print profile is not a verified resume. GitHub API is unauthenticated and rate limited. Existing Pages workflow remains compatible. For Docker, rebuild with the updated nginx.conf. 
