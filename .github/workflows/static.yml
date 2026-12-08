@@ -33,7 +33,7 @@ jobs:
       - name: Prepare Portfolio
         run: |
           mkdir -p public
-          cp index.html style.css app.js lab.js public/
+          cp index.html style.css app.js lab.js training.js kubernetes.js docker.js public/
           cp -r assets public/
 
       - name: Upload Portfolio
