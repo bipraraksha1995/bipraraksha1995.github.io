@@ -12,7 +12,7 @@ const homeView = document.querySelector('#home-view');
 const intro = homeView.querySelector('.intro-page');
 const sectionViews = [...homeView.querySelectorAll(':scope > section')];
 const labNavigation = document.querySelector('#lab-navigation');
-const labSections = ['lab', 'services', 'universe'];
+const labSections = ['lab', 'kubernetes', 'docker', 'services', 'universe'];
 const mainNavigation = document.querySelector('.site-header nav');
 
 function setCurrentLink(navigation, id) {

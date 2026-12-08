@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Bipra Raksha — Cloud and DevSecOps Engineer specializing in infrastructure automation and observability."><title>Bipra Raksha | Cloud & DevSecOps</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script><script defer src="lab.js"></script></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Bipra Raksha — Cloud and DevSecOps Engineer specializing in infrastructure automation and observability."><title>Bipra Raksha | Cloud & DevSecOps</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script><script defer src="lab.js"></script><script defer src="training.js"></script><script defer src="kubernetes.js"></script><script defer src="docker.js"></script></head><body>
 <canvas id="matrix-background" aria-hidden="true"></canvas>
 <a class="skip-link" href="#home">Skip to content</a>
 <header class="site-header">
@@ -27,7 +27,7 @@
         <button type="submit">Run</button>
       </form>
       <nav class="terminal-shortcuts" aria-label="Command shortcuts">
-        <a href="#projects">work</a><a href="#experience">experience</a><a href="#skills">stack</a><a href="#lab">lab</a><a href="#contact">contact</a>
+        <a href="#projects">work</a><a href="#experience">experience</a><a href="#skills">stack</a><a href="#lab">lab</a><a href="#kubernetes">kubernetes</a><a href="#docker">docker</a><a href="#contact">contact</a>
       </nav>
       <p class="terminal-feedback" id="portfolio-feedback" role="status" hidden></p>
     </div>
@@ -48,7 +48,37 @@
   </div>
 </section>
 <div class="stats"><div><strong>5+</strong>Years of experience</div><div><strong>3</strong>Cloud platforms</div><div><strong>3</strong>Organizations</div></div></div>
-<nav id="lab-navigation" class="view-nav" aria-label="Lab sections" hidden><a href="#lab">Pipeline &amp; terminal</a><a href="#services">Technology demos</a><a href="#universe">Infrastructure &amp; incidents</a></nav>
+<nav id="lab-navigation" class="view-nav" aria-label="Lab sections" hidden><a href="#kubernetes">Kubernetes</a><a href="#docker">Docker</a><a href="#lab">Pipeline &amp; terminal</a><a href="#services">Technology demos</a><a href="#universe">Infrastructure &amp; incidents</a></nav>
+<section id="kubernetes" aria-labelledby="kube-title">
+  <p class="eyebrow">Interactive learning lab</p>
+  <h2 id="kube-title">Kubernetes Zero to Hero</h2>
+  <p>Follow a workload from the API server to production, then practice diagnosing, fixing, and verifying realistic incidents. All exercises run as browser simulations.</p>
+  <div class="kube-workspace">
+    <aside id="kube-menu" data-training-menu aria-label="Kubernetes lab topics">
+      <h3>Learning path</h3>
+      <div id="kube-lessons" data-training-lessons class="kube-menu-group"></div>
+      <h3>Production incidents</h3>
+      <div id="kube-incidents" data-training-incidents class="kube-menu-group"></div>
+      <p id="kube-progress" data-training-progress role="status">0 of 3 incidents verified</p>
+    </aside>
+    <article id="kube-panel" data-training-panel aria-label="Current exercise"></article>
+  </div>
+</section>
+<section id="docker" aria-labelledby="docker-title">
+  <p class="eyebrow">Interactive learning lab</p>
+  <h2 id="docker-title">Docker Zero to Hero</h2>
+  <p>Follow an application from Dockerfile to Compose, then diagnose and resolve container failures. All exercises run as browser simulations.</p>
+  <div class="kube-workspace">
+    <aside id="docker-menu" data-training-menu aria-label="Docker lab topics">
+      <h3>Learning path</h3>
+      <div id="docker-lessons" data-training-lessons class="kube-menu-group"></div>
+      <h3>Production incidents</h3>
+      <div id="docker-incidents" data-training-incidents class="kube-menu-group"></div>
+      <p id="docker-progress" data-training-progress role="status">0 of 3 incidents verified</p>
+    </aside>
+    <article id="docker-panel" data-training-panel aria-label="Current exercise"></article>
+  </div>
+</section>
 <section id="projects"><p class="eyebrow">Selected work</p><h2>Engineering case studies</h2><p>Selected professional implementations and proofs of concept. Architecture details are generalized to protect confidential information.</p><div id="filters" class="filters" aria-label="Filter projects"></div><div id="project-grid" class="grid"></div><noscript>Enable JavaScript to view the project case studies.</noscript></section>
 <section id="experience"><p class="eyebrow">Experience</p><h2>Professional journey</h2><div class="view-links"><a class="button secondary" href="#about">How I work ↗</a><a class="button secondary" href="#recruiter">Professional snapshot ↗</a></div><div class="timeline">
 <article><small>APR 2026 — PRESENT</small><h3>Prath Technologies</h3><p class="role">Cloud / DevSecOps Engineering</p><p>Application deployments, Jenkins automation, security scanning, centralized monitoring, multi-tenant dashboard development and enterprise firewall operations.</p></article>
